@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#183c32">
+<meta name="description" content="Build a business profile and plan a promotion with the SocialBoost business toolkit.">
+<title>Business Toolkit | SocialBoost</title>
+<link rel="stylesheet" href="./toolkit.css">
+<script src="./toolkit.js" defer></script>
+</head>
+<body>
+<header class="top"><nav class="wrap nav" aria-label="Main navigation">
+<a class="brand" href="./index.html"><span class="mark">S</span>SocialBoost</a>
+<div class="nav-links"><a href="./index.html#explore">Explore</a><a href="./index.html#business">For businesses</a><a class="current" href="./business-toolkit.html" aria-current="page">Business toolkit</a></div>
+</nav></header>
+<main class="wrap">
+<section class="intro"><div class="kicker"><span></span> Business workspace</div>
+<h1>Business toolkit<span>.</span></h1>
+<p>Prepare your business profile, draft promotion copy and plan your campaign budget in one workspace.</p>
+</section>
+<div class="workspace">
+<div class="forms">
+<section class="panel" aria-labelledby="profile-title">
+<div class="section-label">01 / Business profile</div><h2 id="profile-title">Your business details</h2>
+<p class="sub">Create a reusable profile for your business.</p>
+<form id="profile-form">
+<div class="fields">
+<label>Business name<input id="business-name" required maxlength="100" placeholder="e.g. Ayo Studio"></label>
+<label>City<input id="city" required maxlength="80" placeholder="e.g. Lagos"></label>
+<label>Category<select id="category" required><option value="">Choose a category</option><option>Fashion & style</option><option>Beauty & wellness</option><option>Food & drink</option><option>Home & living</option><option>Professional services</option><option>Retail</option><option>Other</option></select></label>
+<label>Contact method<input id="contact" maxlength="150" placeholder="Business email or phone"></label>
+<label class="wide">Business description<textarea id="description" rows="3" maxlength="600" placeholder="What do you offer, and who is it for?"></textarea></label>
+</div>
+<div class="actions"><button class="primary" type="submit">Update profile preview</button><button class="secondary" type="button" id="export-profile">Download profile</button></div>
+</form>
+</section>
+<section class="panel" aria-labelledby="campaign-title">
+<div class="section-label">02 / Campaign planner</div><h2 id="campaign-title">Plan a promotion</h2>
+<p class="sub">Set a budget and schedule, then draft a message for your chosen channels.</p>
+<form id="campaign-form">
+<div class="fields">
+<label class="wide">Promotion name<input id="campaign-name" maxlength="100" required placeholder="e.g. Weekend collection"></label>
+<label>Total budget (₦)<input id="budget" type="number" min="0" max="100000000" step="0.01" required value="50000"></label>
+<label>Campaign length (days)<input id="days" type="number" min="1" max="365" step="1" required value="14"></label>
+<label class="wide">Offer or message<textarea id="offer" rows="3" maxlength="400" placeholder="Describe the offer and what customers should do next."></textarea></label>
+</div>
+<fieldset><legend>Promotion channels</legend><div class="channels">
+<label><input type="checkbox" name="channel" value="Instagram" checked> Instagram</label>
+<label><input type="checkbox" name="channel" value="WhatsApp" checked> WhatsApp</label>
+<label><input type="checkbox" name="channel" value="Facebook"> Facebook</label>
+<label><input type="checkbox" name="channel" value="Email"> Email</label>
+</div></fieldset>
+<div class="actions"><button class="primary" type="submit">Update campaign plan</button><button class="secondary" type="button" id="export-plan">Download plan</button></div>
+</form>
+</section>
+</div>
+<aside class="side" aria-label="Workspace previews">
+<section class="preview"><div class="section-label">Profile preview</div><div class="avatar" id="initials">SB</div><h2 id="preview-name">Your business</h2><p id="preview-meta">Category · City</p><p id="preview-description">Your business description will appear here.</p><p id="preview-contact" class="contact"></p></section>
+<section class="panel"><div class="section-label">Budget overview</div><h2>Campaign split</h2><div class="metric"><span>Daily budget</span><strong id="daily">₦0</strong></div>
+<div class="metric"><span>Selected channels</span><strong id="channel-count">0</strong></div>
+<div class="bar" id="bar" aria-hidden="true"></div><div id="allocations" class="allocations"></div>
+<p class="note">This is an equal budget allocation for planning. Actual advertising costs may vary.</p></section>
+<section class="panel"><div class="section-label">Draft copy</div><h2>Promotion message</h2><p id="copy-preview" class="copy">Add your business name and offer to generate a draft.</p><button class="secondary" type="button" id="copy-message">Copy message</button><p class="note" id="copy-status" role="status" aria-live="polite"></p></section>
+</aside>
+</div>
+<section class="storage"><div><strong>Keep your workspace</strong><p>Save your draft on this device for your next visit. Nothing is published or sent to a server.</p></div><button class="primary" id="save-draft" type="button">Save draft on this device</button><p id="save-status" role="status" aria-live="polite"></p></section>
+</main>
+<footer class="wrap"><a href="./index.html">← Back to SocialBoost</a></footer>
+</body>
+</html>
